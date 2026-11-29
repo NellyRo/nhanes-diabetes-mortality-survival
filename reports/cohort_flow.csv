@@ -1,0 +1,8 @@
+"step","criterion","n_remaining","excluded"
+0,"NHANES 1999-2018 participants",101316,NA
+1,"Examined in the mobile examination centre",96766,4550
+2,"Aged 20-79 years",48699,48067
+3,"Not pregnant",47230,1469
+4,"HbA1c measured and diabetes question answered",45149,2081
+5,"Eligible for mortality linkage",45060,89
+6,"Complete covariates",43998,1062

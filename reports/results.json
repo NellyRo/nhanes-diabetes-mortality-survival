@@ -1,0 +1,395 @@
+{
+  "data": {
+    "cycles": "1999-2000 to 2017-2018",
+    "mortality_follow_up_end": "2019-12-31"
+  },
+  "cohort": {
+    "flow": [
+      {
+        "step": 0,
+        "criterion": "NHANES 1999-2018 participants",
+        "n_remaining": 101316
+      },
+      {
+        "step": 1,
+        "criterion": "Examined in the mobile examination centre",
+        "n_remaining": 96766
+      },
+      {
+        "step": 2,
+        "criterion": "Aged 20-79 years",
+        "n_remaining": 48699
+      },
+      {
+        "step": 3,
+        "criterion": "Not pregnant",
+        "n_remaining": 47230
+      },
+      {
+        "step": 4,
+        "criterion": "HbA1c measured and diabetes question answered",
+        "n_remaining": 45149
+      },
+      {
+        "step": 5,
+        "criterion": "Eligible for mortality linkage",
+        "n_remaining": 45060
+      },
+      {
+        "step": 6,
+        "criterion": "Complete covariates",
+        "n_remaining": 43998
+      }
+    ],
+    "n": 43998,
+    "deaths": 5140,
+    "cvd_deaths": 1471,
+    "person_years": 428043.416667,
+    "median_follow_up_years": 9.333333,
+    "weighted_population_millions": 192.587484,
+    "n_psu": 301,
+    "n_strata": 148,
+    "by_group": {
+      "Normoglycaemia": {
+        "n": 27975,
+        "deaths": 2345,
+        "cvd_deaths": 607,
+        "weighted_prevalence_pct": 71.661953,
+        "crude_death_rate_per_1000py": 6.103274
+      },
+      "Prediabetes": {
+        "n": 9323,
+        "deaths": 1184,
+        "cvd_deaths": 343,
+        "weighted_prevalence_pct": 17.575754,
+        "crude_death_rate_per_1000py": 12.790145
+      },
+      "Undiagnosed diabetes": {
+        "n": 1269,
+        "deaths": 225,
+        "cvd_deaths": 68,
+        "weighted_prevalence_pct": 1.933683,
+        "crude_death_rate_per_1000py": 18.003559
+      },
+      "Diagnosed diabetes": {
+        "n": 5431,
+        "deaths": 1386,
+        "cvd_deaths": 453,
+        "weighted_prevalence_pct": 8.82861,
+        "crude_death_rate_per_1000py": 28.201773
+      }
+    }
+  },
+  "hazard_ratios": [
+    {
+      "model": "Model 1",
+      "outcome": "All-cause",
+      "group": "Prediabetes",
+      "hr": 1.09662,
+      "lo": 0.990526,
+      "hi": 1.214077,
+      "p": 0.075627
+    },
+    {
+      "model": "Model 1",
+      "outcome": "All-cause",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.424026,
+      "lo": 1.180453,
+      "hi": 1.717858,
+      "p": 0.000221
+    },
+    {
+      "model": "Model 1",
+      "outcome": "All-cause",
+      "group": "Diagnosed diabetes",
+      "hr": 2.0658,
+      "lo": 1.878155,
+      "hi": 2.272193,
+      "p": 2.017468e-50
+    },
+    {
+      "model": "Model 2",
+      "outcome": "All-cause",
+      "group": "Prediabetes",
+      "hr": 0.996557,
+      "lo": 0.895726,
+      "hi": 1.108737,
+      "p": 0.949464
+    },
+    {
+      "model": "Model 2",
+      "outcome": "All-cause",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.208429,
+      "lo": 0.989711,
+      "hi": 1.475481,
+      "p": 0.063101
+    },
+    {
+      "model": "Model 2",
+      "outcome": "All-cause",
+      "group": "Diagnosed diabetes",
+      "hr": 1.664462,
+      "lo": 1.507546,
+      "hi": 1.837711,
+      "p": 6.42365e-24
+    },
+    {
+      "model": "Model 1",
+      "outcome": "CVD (cause-specific)",
+      "group": "Prediabetes",
+      "hr": 1.153633,
+      "lo": 0.957775,
+      "hi": 1.389543,
+      "p": 0.132189
+    },
+    {
+      "model": "Model 1",
+      "outcome": "CVD (cause-specific)",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.579424,
+      "lo": 1.078205,
+      "hi": 2.31364,
+      "p": 0.018946
+    },
+    {
+      "model": "Model 1",
+      "outcome": "CVD (cause-specific)",
+      "group": "Diagnosed diabetes",
+      "hr": 2.66426,
+      "lo": 2.244561,
+      "hi": 3.162436,
+      "p": 3.869705e-29
+    },
+    {
+      "model": "Model 2",
+      "outcome": "CVD (cause-specific)",
+      "group": "Prediabetes",
+      "hr": 1.001633,
+      "lo": 0.824691,
+      "hi": 1.216538,
+      "p": 0.986873
+    },
+    {
+      "model": "Model 2",
+      "outcome": "CVD (cause-specific)",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.180781,
+      "lo": 0.80322,
+      "hi": 1.735818,
+      "p": 0.39793
+    },
+    {
+      "model": "Model 2",
+      "outcome": "CVD (cause-specific)",
+      "group": "Diagnosed diabetes",
+      "hr": 1.859122,
+      "lo": 1.571563,
+      "hi": 2.199298,
+      "p": 4.720872e-13
+    },
+    {
+      "model": "Exclude deaths in first 2 years",
+      "outcome": "All-cause",
+      "group": "Prediabetes",
+      "hr": 1.009047,
+      "lo": 0.90687,
+      "hi": 1.122737,
+      "p": 0.868671
+    },
+    {
+      "model": "Exclude deaths in first 2 years",
+      "outcome": "All-cause",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.188246,
+      "lo": 0.962825,
+      "hi": 1.466444,
+      "p": 0.108049
+    },
+    {
+      "model": "Exclude deaths in first 2 years",
+      "outcome": "All-cause",
+      "group": "Diagnosed diabetes",
+      "hr": 1.655025,
+      "lo": 1.493079,
+      "hi": 1.834537,
+      "p": 8.855166e-22
+    },
+    {
+      "model": "Exclude prevalent CVD",
+      "outcome": "All-cause",
+      "group": "Prediabetes",
+      "hr": 1.000229,
+      "lo": 0.887081,
+      "hi": 1.127809,
+      "p": 0.99702
+    },
+    {
+      "model": "Exclude prevalent CVD",
+      "outcome": "All-cause",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.170022,
+      "lo": 0.933912,
+      "hi": 1.465826,
+      "p": 0.172116
+    },
+    {
+      "model": "Exclude prevalent CVD",
+      "outcome": "All-cause",
+      "group": "Diagnosed diabetes",
+      "hr": 1.606619,
+      "lo": 1.427239,
+      "hi": 1.808543,
+      "p": 4.178193e-15
+    },
+    {
+      "model": "Complete case (income known)",
+      "outcome": "All-cause",
+      "group": "Prediabetes",
+      "hr": 0.981651,
+      "lo": 0.874859,
+      "hi": 1.101478,
+      "p": 0.752633
+    },
+    {
+      "model": "Complete case (income known)",
+      "outcome": "All-cause",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.216748,
+      "lo": 0.996975,
+      "hi": 1.484968,
+      "p": 0.053582
+    },
+    {
+      "model": "Complete case (income known)",
+      "outcome": "All-cause",
+      "group": "Diagnosed diabetes",
+      "hr": 1.670338,
+      "lo": 1.514824,
+      "hi": 1.841818,
+      "p": 7.884988e-25
+    },
+    {
+      "model": "Age as time scale",
+      "outcome": "All-cause",
+      "group": "Prediabetes",
+      "hr": 0.97065,
+      "lo": 0.873199,
+      "hi": 1.078976,
+      "p": 0.581046
+    },
+    {
+      "model": "Age as time scale",
+      "outcome": "All-cause",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.201,
+      "lo": 0.983441,
+      "hi": 1.466687,
+      "p": 0.072456
+    },
+    {
+      "model": "Age as time scale",
+      "outcome": "All-cause",
+      "group": "Diagnosed diabetes",
+      "hr": 1.625302,
+      "lo": 1.46667,
+      "hi": 1.801091,
+      "p": 1.871622e-20
+    }
+  ],
+  "fine_gray": [
+    {
+      "model": "Fine-Gray (Model 2)",
+      "outcome": "CVD (subdistribution)",
+      "group": "Prediabetes",
+      "hr": 0.984629,
+      "lo": 0.816921,
+      "hi": 1.186768,
+      "p": 0.870838
+    },
+    {
+      "model": "Fine-Gray (Model 2)",
+      "outcome": "CVD (subdistribution)",
+      "group": "Undiagnosed diabetes",
+      "hr": 1.170545,
+      "lo": 0.814108,
+      "hi": 1.683037,
+      "p": 0.395358
+    },
+    {
+      "model": "Fine-Gray (Model 2)",
+      "outcome": "CVD (subdistribution)",
+      "group": "Diagnosed diabetes",
+      "hr": 1.635305,
+      "lo": 1.366051,
+      "hi": 1.957631,
+      "p": 8.401591e-08
+    }
+  ],
+  "cumulative_incidence_15y": [
+    {
+      "group": "Normoglycaemia",
+      "cvd": 0.021716,
+      "other": 0.07009
+    },
+    {
+      "group": "Prediabetes",
+      "cvd": 0.055726,
+      "other": 0.146022
+    },
+    {
+      "group": "Undiagnosed diabetes",
+      "cvd": 0.07493,
+      "other": 0.166691
+    },
+    {
+      "group": "Diagnosed diabetes",
+      "cvd": 0.137042,
+      "other": 0.248058
+    }
+  ],
+  "proportional_hazards": {
+    "glycaemic_status_p": 0.175006,
+    "global_p": 9.098384e-17
+  },
+  "hba1c_spline": {
+    "reference": 5.4,
+    "knots": [4.9, 5.4, 6],
+    "boundary_knots": [4.5, 7.7],
+    "n": 38567,
+    "deaths": 3754,
+    "hr_at": {
+      "5.0": {
+        "hba1c": 5,
+        "hr": 1.096689,
+        "lo": 0.979612,
+        "hi": 1.227759
+      },
+      "6.0": {
+        "hba1c": 6,
+        "hr": 0.980529,
+        "lo": 0.881276,
+        "hi": 1.09096
+      },
+      "6.5": {
+        "hba1c": 6.5,
+        "hr": 1.049681,
+        "lo": 0.896284,
+        "hi": 1.229331
+      },
+      "7.0": {
+        "hba1c": 7,
+        "hr": 1.198183,
+        "lo": 1.001647,
+        "hi": 1.433282
+      }
+    }
+  },
+  "software": {
+    "R": "R version 4.6.2 (2026-10-29)",
+    "survey": "4.5",
+    "survival": "3.8.12",
+    "duckdb": "2.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+"characteristic","Normoglycaemia","Prediabetes","Undiagnosed diabetes","Diagnosed diabetes"
+"Participants, n (unweighted)",27975,9323,1269,5431
+"Weighted population, millions",138,33.8,3.7,17
+"Weighted prevalence, %",71.7,17.6,1.9,8.8
+"Age, mean years",42.2,53.8,54.8,58
+"HbA1c, mean %",5.2,5.9,7.7,7.4
+"Female, %",51.1,51.6,46,48.8
+"Non-Hispanic Black, %",8.8,16.5,18.6,16
+"Mexican American, %",7.9,8.7,12.9,9.2
+"Less than high school, %",14.3,20.5,26.9,25.2
+"Income-to-poverty ratio <1.3, %",18.6,20.5,25.6,23.7
+"Current smoker, %",22.6,23.7,20.1,17.6
+"BMI >=30 kg/m2, %",28.9,48.4,70.4,61.9
+"Self-reported hypertension, %",21.3,41.1,50,67.1
+"Prevalent CVD, %",4.4,10.6,13.2,25.8
+"Deaths, n",2345,1184,225,1386
+"CVD deaths, n",607,343,68,453
+"Follow-up, median years",10.2,8.2,8.4,7.3

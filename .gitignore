@@ -1,0 +1,14 @@
+# Data: NHANES downloads and the DuckDB database are reproducible via R/
+data/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+Rplots.pdf
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

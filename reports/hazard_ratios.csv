@@ -1,0 +1,25 @@
+"model","outcome","group","hr","lo","hi","p"
+"Model 1","All-cause","Prediabetes",1.097,0.991,1.214,0.0756
+"Model 1","All-cause","Undiagnosed diabetes",1.424,1.18,1.718,0.000221
+"Model 1","All-cause","Diagnosed diabetes",2.066,1.878,2.272,2.02e-50
+"Model 2","All-cause","Prediabetes",0.997,0.896,1.109,0.949
+"Model 2","All-cause","Undiagnosed diabetes",1.208,0.99,1.475,0.0631
+"Model 2","All-cause","Diagnosed diabetes",1.664,1.508,1.838,6.42e-24
+"Model 1","CVD (cause-specific)","Prediabetes",1.154,0.958,1.39,0.132
+"Model 1","CVD (cause-specific)","Undiagnosed diabetes",1.579,1.078,2.314,0.0189
+"Model 1","CVD (cause-specific)","Diagnosed diabetes",2.664,2.245,3.162,3.87e-29
+"Model 2","CVD (cause-specific)","Prediabetes",1.002,0.825,1.217,0.987
+"Model 2","CVD (cause-specific)","Undiagnosed diabetes",1.181,0.803,1.736,0.398
+"Model 2","CVD (cause-specific)","Diagnosed diabetes",1.859,1.572,2.199,4.72e-13
+"Exclude deaths in first 2 years","All-cause","Prediabetes",1.009,0.907,1.123,0.869
+"Exclude deaths in first 2 years","All-cause","Undiagnosed diabetes",1.188,0.963,1.466,0.108
+"Exclude deaths in first 2 years","All-cause","Diagnosed diabetes",1.655,1.493,1.835,8.86e-22
+"Exclude prevalent CVD","All-cause","Prediabetes",1,0.887,1.128,0.997
+"Exclude prevalent CVD","All-cause","Undiagnosed diabetes",1.17,0.934,1.466,0.172
+"Exclude prevalent CVD","All-cause","Diagnosed diabetes",1.607,1.427,1.809,4.18e-15
+"Complete case (income known)","All-cause","Prediabetes",0.982,0.875,1.101,0.753
+"Complete case (income known)","All-cause","Undiagnosed diabetes",1.217,0.997,1.485,0.0536
+"Complete case (income known)","All-cause","Diagnosed diabetes",1.67,1.515,1.842,7.88e-25
+"Age as time scale","All-cause","Prediabetes",0.971,0.873,1.079,0.581
+"Age as time scale","All-cause","Undiagnosed diabetes",1.201,0.983,1.467,0.0725
+"Age as time scale","All-cause","Diagnosed diabetes",1.625,1.467,1.801,1.87e-20
