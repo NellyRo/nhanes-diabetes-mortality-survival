@@ -250,7 +250,7 @@ docker build --build-arg BASE_IMAGE=mirror.gcr.io/rocker/r-ver:4.6.2 -t nhanes-d
 ## Data, references & licences
 
 * **NHANES** 1999–2018, CDC National Center for Health Statistics: <https://wwwn.cdc.gov/nchs/nhanes/>. Public domain.
-* **NCHS Public-use Linked Mortality Files**, follow-up through 31 Dec 2019: <https://www.cdc.gov/nchs/linked-data/mortality-files/>. Public domain.
+* **NCHS Public-use Linked Mortality Files**, follow-up through 31 Dec 2019: <https://www.cdc.gov/nchs/linked-data/mortality-files/> (files: <https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/>). Public domain.
 * American Diabetes Association. 2. Diagnosis and classification of diabetes: *Standards of Care in Diabetes*. Diabetes Care.
 * Lumley T. *Complex Surveys: A Guide to Analysis Using R*. Wiley, 2010 (the `survey` package).
 * Fine JP, Gray RJ. A proportional hazards model for the subdistribution of a competing risk. *JASA* 1999;94:496–509.
